@@ -110,4 +110,6 @@ Y decile algo así (adaptado, con el nombre real del asistente):
 >
 > Ahora: **abrí el proyecto "Asistente {Asistente}"** (si no lo ves en la lista, cerrá Antigravity y volvé a abrirlo) y escribí **/empezar**. Ahí conectamos tu Gmail, Drive y demás, y aprendo cómo escribís.
 
+De ahora en adelante, **las actualizaciones le llegan solas**: su asistente le avisa cuando hay una versión nueva y, si ella dice que sí, la instala él.
+
 **No sigas trabajando en esta conversación:** el asistente funciona desde su propio proyecto, donde están sus reglas y habilidades.
